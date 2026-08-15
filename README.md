@@ -1,16 +1,39 @@
-## Hi there 👋
+# Olá, eu sou Yan Tavares 👋
 
-<!--
-**yan-tavaresTI/yan-tavaresTI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Engenharia de Software  
+💻 Desenvolvedor em formação  
+🌐 Interesse em Desenvolvimento Web
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou estudante de Engenharia de Software e estou construindo minha carreira na área de tecnologia.
+
+Atualmente, estou focado em desenvolver minhas habilidades em programação, lógica, desenvolvimento web e construção de projetos práticos.
+
+Este perfil reúne meus projetos, estudos e minha evolução como desenvolvedor.
+
+## 🛠️ Tecnologias
+
+- Python
+- C
+- Java
+- HTML
+- CSS
+- JavaScript
+
+## 📚 Atualmente estudando
+
+- Python
+- C / C#
+- Engenharia de Software
+- Desenvolvimento Web
+- Lógica de Programação
+- Estruturas de dados e algoritmos
+
+## 🚀 Projetos
+
+Aqui você encontrará projetos acadêmicos, pessoais e de prática desenvolvidos ao longo da minha formação.
+
+## 📫 Contato
+
+📧 **E-mail:** yantavares.rh@gmail.com
