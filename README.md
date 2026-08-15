@@ -1,7 +1,7 @@
 # Olá, eu sou Yan Tavares 👋
 
 🎓 Estudante de Engenharia de Software  
-💻 Desenvolvedor em formação  
+💻 Desenvolvedor Python em formação  
 🌐 Interesse em Desenvolvimento Web
 
 ## Sobre mim
